@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Animated Food Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff7ed;
+        }
+
+        header {
+            background-color: #ea580c;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            animation: slideDown 1s ease;
+        }
+
+        header h1 {
+            font-size: 35px;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .hero h2 {
+            color: #ea580c;
+            font-size: 30px;
+            animation: fadeIn 2s ease;
+        }
+
+        .hero p {
+            margin-top: 15px;
+        }
+
+        .menu {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 30px;
+        }
+
+        .card {
+            background-color: white;
+            width: 250px;
+            padding: 15px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px #ccc;
+            transition: transform 0.5s, box-shadow 0.5s;
+            animation: zoomIn 1s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-15px) scale(1.05);
+            box-shadow: 0 10px 20px #999;
+        }
+
+        .card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.5s;
+        }
+
+        .card img:hover {
+            transform: rotate(5deg) scale(1.1);
+        }
+
+        .card h3 {
+            color: #ea580c;
+            margin: 15px 0;
+        }
+
+        .card p {
+            margin-bottom: 15px;
+        }
+
+        button {
+            background-color: #ea580c;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: transform 0.3s, background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #9a3412;
+            transform: scale(1.1);
+        }
+
+        button:active {
+            transform: scale(0.9);
+        }
+
+        .offer {
+            background-color: #fed7aa;
+            text-align: center;
+            padding: 25px;
+            margin: 20px;
+            border-radius: 10px;
+            animation: bounce 2s infinite;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes zoomIn {
+            from {
+                transform: scale(0.5);
+                opacity: 0;
+            }
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+
+            .card {
+                width: 90%;
+            }
+
+            header h1 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Foodie's Paradise</h1>
+        <p>Delicious Food, Amazing Experience!</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Menu</a>
+        <a href="#">Offers</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <section class="hero">
+        <h2>Welcome to Foodie's Paradise!</h2>
+        <p>Enjoy delicious food with exciting offers.</p>
+    </section>
+
+    <section class="menu">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Burger">
+            <h3>Cheese Burger</h3>
+            <p>Price: ₹149</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="Pizza">
+            <h3>Veg Pizza</h3>
+            <p>Price: ₹199</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=500" alt="Noodles">
+            <h3>Hakka Noodles</h3>
+            <p>Price: ₹129</p>
+            <button>Order Now</button>
+        </div>
+
+    </section>
+
+    <section class="offer">
+        <h2>Special Offer!</h2>
+        <p>Get 20% OFF on your first order!</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Foodie's Paradise | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
+ 

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6fa;
+        }
+
+        header {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1::before {
+            content: "★ ";
+            color: gold;
+        }
+
+        header h1::after {
+            content: " ★";
+            color: gold;
+        }
+
+        nav {
+            background-color: #2563eb;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+            text-decoration: underline;
+        }
+
+        .container {
+            width: 85%;
+            margin: 30px auto;
+            text-align: center;
+        }
+
+        h2 {
+            color: #172554;
+            margin-bottom: 20px;
+        }
+
+        h2::after {
+            content: "";
+            display: block;
+            width: 80px;
+            height: 4px;
+            background-color: #2563eb;
+            margin: 10px auto;
+        }
+
+        
+        .courses {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            width: 220px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px #ccc;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            background-color: #dbeafe;
+        }
+        .card:first-child {
+            border-top: 5px solid orange;
+        }
+
+        .card:nth-child(2) {
+            border-top: 5px solid green;
+        }
+
+        .card h3::before {
+            content: "➤ ";
+            color: #2563eb;
+        }
+
+        button {
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            margin-top: 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Pseudo-class :active */
+        button:active {
+            background-color: red;
+        }
+
+        /* Pseudo-class :focus */
+        input:focus {
+            outline: 2px solid blue;
+            background-color: #e0f2fe;
+        }
+
+        .description::first-letter {
+            font-size: 30px;
+            color: red;
+            font-weight: bold;
+        }
+
+        ::selection {
+            background-color: yellow;
+            color: black;
+        }
+
+        input {
+            padding: 10px;
+            margin-top: 20px;
+        }
+
+        footer {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        footer p::after {
+            content: " | Thank You!";
+            color: gold;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ABC College</h1>
+        <p>Learn Today, Lead Tomorrow</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Courses</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <h2>Welcome to Our College</h2>
+
+        <p class="description">
+            Our college provides quality education and
+            excellent learning opportunities for students.
+        </p>
+
+        <h2>Our Courses</h2>
+
+        <div class="courses">
+
+            <div class="card">
+                <h3>Computer Science</h3>
+                <p>Learn programming and technology.</p>
+                <button>Explore</button>
+            </div>
+
+            <div class="card">
+                <h3>Mechanical</h3>
+                <p>Learn machines and engineering.</p>
+                <button>Explore</button>
+            </div>
+
+            <div class="card">
+                <h3>Electrical</h3>
+                <p>Learn electrical systems.</p>
+                <button>Explore</button>
+            </div>
+
+        </div>
+
+        <h2>Contact Us</h2>
+
+        <input type="text" placeholder="Enter your name">
+
+    </div>
+
+    <footer>
+        <p>© 2026 ABC College</p>
+    </footer>
+
+</body>
+</html>
+
+

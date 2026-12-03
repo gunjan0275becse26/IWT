@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daily News Portal</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            font-size: 1rem;
+        }
+
+        
+        header {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            width: 100%;
+        }
+
+         header h1 {
+            font-size: 2.5rem;
+        }
+
+        
+        nav {
+            background-color: #2563eb;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+            padding: 1rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 1rem;
+        }
+
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 2rem auto;
+        }
+
+        .heading {
+            margin-bottom: 1.5rem;
+            color: #172554;
+        }
+
+        
+        .news-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+
+       
+        .news-card {
+            background-color: white;
+            width: calc(33.33% - 1rem);
+            padding: 1rem;
+            border-radius: 10px;
+           
+        }
+
+        .news-card img {
+            width: 100%;
+            height: 12rem;
+          
+            border-radius: 8px;
+        }
+
+        .news-card h3 {
+            margin: 1rem 0;
+            color: #1e40af;
+        }
+
+        .news-card p {
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        .news-card a {
+            display: inline-block;
+            margin-top: 1rem;
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        
+        footer {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 2rem;
+        }
+
+       
+        @media screen and (max-width: 900px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            .news-card {
+                width: calc(50% - 0.75rem);
+            }
+        }
+
+        @media screen and (max-width: 600px) {
+            header {
+                padding: 1.5rem;
+            }
+
+            header h1 {
+                font-size: 1.6rem;
+            }
+
+            nav {
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+            }
+
+            .container {
+                width: 95%;
+            }
+
+            .news-container {
+                flex-direction: column;
+            }
+
+            .news-card {
+                width: 100%;
+            }
+
+            .news-card img {
+                height: 13rem;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>DAILY NEWS</h1>
+        <p>Your Source of Latest News</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Politics</a>
+        <a href="#">Sports</a>
+        <a href="#">Technology</a>
+        <a href="#">Entertainment</a>
+    </nav>
+
+    
+    <div class="container">
+
+        <h2 class="heading">Latest News</h2>
+
+        <div class="news-container">
+
+            <div class="news-card">
+                <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?w=500" alt="Newspaper">
+                <h3>Breaking News</h3>
+                <p>Stay updated with the latest national and international headlines.</p>
+                <a href="#">Read More →</a>
+            </div>
+
+            <div class="news-card">
+                <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=500" alt="News reporting">
+                <h3>Technology News</h3>
+                <p>Discover the latest innovations and developments in technology.</p>
+                <a href="#">Read More →</a>
+            </div>
+
+            <div class="news-card">
+                <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=500" alt="Sports">
+                <h3>Sports News</h3>
+                <p>Get updates about sports events, players, and championships.</p>
+                <a href="#">Read More →</a>
+            </div>
+
+        </div>
+    </div>
+    <footer>
+        <p>© 2026 Daily News Portal. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+
+ 
