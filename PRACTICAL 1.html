@@ -1,0 +1,28 @@
+Client–Server Architecture
+Client–Server Architecture is a network model in which two main components communicate with each other:
+•	Client: The device/application that requests a service or resource.
+Example: Chrome, Firefox, or Edge browser.
+•	Server: A computer/system that receives the request, processes it, and sends back the required resource or response.
+Example: A web server hosting a college website.
+
+        CLIENT                              SERVER
+   (Web Browser)                         (Web Server)
+        │                                      │
+        │────── HTTP Request ─────────────────>│
+        │                                      │
+        │                              Processes request
+        │                                      │
+        │<───── HTTP Response ─────────────────│
+        │                                      │
+   Displays webpage
+
+
+
+
+   
+  The Inspect Element :
+The Inspect Element feature allows users to temporarily view and modify the HTML and CSS of a webpage in their own browser.
+For example, the displayed price of a product on a webpage can be temporarily changed using the Elements tab.
+However, this modification happens only on the client side.
+Important Concept: Changing a value using Inspect Element does not change the actual data stored on the server or database.
+The modified value is visible only in that browser session. When the webpage is refreshed, the browser requests the original data again from the server, and the original value is restored.
