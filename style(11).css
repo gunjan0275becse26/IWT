@@ -1,0 +1,124 @@
+
+* {
+    box-sizing: border-box;
+}
+
+.header {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.header h1 {
+    font-size: 36px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.navbar {
+    background-color: #1e40af;
+    padding: 15px;
+    text-align: center;
+}
+
+.navbar a {
+    color: rgb(139, 21, 21);
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.welcome {
+    background-color: #3b82f6;
+    text-align: center;
+    padding: 50px 20px;
+    color: rgb(66, 207, 127);
+}
+
+.btn {
+    background-color: #facc15;
+    color: #172554;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.course-section {
+    padding: 30px;
+    text-align: center;
+}
+
+.course-box {
+    display: inline-block;
+    background-color: white;
+    width: 28%;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    vertical-align: top;
+}
+
+.course-box p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.text-section {
+    background-color: #dbeafe;
+    padding: 30px;
+    text-align: center;
+}
+
+.uppercase {
+    text-transform: uppercase;
+}
+
+.capitalize {
+    text-transform: capitalize;
+}
+
+.italic {
+    font-style: italic;
+}
+
+.underline {
+    text-decoration: underline;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+.shadow {
+    text-shadow: 2px 2px 3px gray;
+    font-size: 22px;
+}
+
+.contact {
+    background-color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.footer {
+    background-color: #172554;
+    color: rgb(83, 209, 228);
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 768px) {
+    .course-box {
+        width: 90%;
+    }
+
+    .navbar a {
+        display: inline-block;
+        margin: 8px;
+    }
+}

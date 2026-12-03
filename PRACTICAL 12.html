@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f7;
+            margin: 0;
+            color: #333;
+        }
+
+        h1 {
+            color: white;
+            text-align: center;
+        }
+
+        .header {
+            background-color: #172554;
+            padding: 25px;
+        }
+
+        .profile-card {
+            background-color: white;
+            width: 60%;
+            margin: 35px auto;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px gray;
+        }
+
+        #student-name {
+            color: #2563eb;
+            font-size: 28px;
+            text-align: center;
+        }
+
+        #details {
+            background-color: #dbeafe;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        input[type="email"] {
+            border: 2px solid #2563eb;
+            padding: 8px;
+            border-radius: 5px;
+        }
+
+        a[target="_blank"] {
+            color: #2563eb;
+            font-weight: bold;
+        }
+
+        .profile-card h2 {
+            color: #172554;
+            border-bottom: 2px solid #2563eb;
+            padding-bottom: 8px;
+        }
+
+        h3, p {
+            line-height: 1.6;
+        }
+
+        p {
+            color: gray;
+        }
+
+        .highlight {
+            color: green;
+        }
+
+        #special {
+            color: red;
+        }
+
+        .profile-card {
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        .profile-card span {
+            color: inherit;
+        }
+
+        button {
+            background-color: #2563eb;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #172554;
+        }
+
+        .footer {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media (max-width: 768px) {
+            .profile-card {
+                width: 85%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Student Profile</h1>
+    </header>
+
+    <main>
+
+        <section class="profile-card">
+
+            <h2 id="student-name">Laura Sharma</h2>
+
+            <p style="text-align: center;">
+                B.E. Computer Science Engineering
+            </p>
+
+            <h2>Personal Information</h2>
+
+            <div id="details">
+
+                <p><strong>Roll Number:</strong> 2026CSE101</p>
+
+                <p><strong>College:</strong> Chitkara University</p>
+
+                <p><strong>Semester:</strong> 1st Semester</p>
+
+                <p><strong>Department:</strong> Computer Science</p>
+
+                <p><strong>Email:</strong>
+                    <input type="email" value="laura@gmail.com" readonly>
+                </p>
+
+            </div>
+
+            <h2>Academic Details</h2>
+
+            <p class="highlight">
+                Current CGPA: 9.2
+            </p>
+
+            <p id="special">
+                Academic Status: Excellent Performance
+            </p>
+
+            <h2>Skills</h2>
+
+            <p>HTML, CSS, C Programming, Java</p>
+
+            <h2>Achievements</h2>
+
+            <p>Participated in College Coding Competition.</p>
+
+            <h2>Social Profile</h2>
+
+            <p>
+                <a href="https://www.linkedin.com"
+                   target="_blank">
+                    Visit LinkedIn
+                </a>
+            </p>
+
+            <button type="button">Download Profile</button>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 ABC College | Student Profile</p>
+    </footer>
+
+</body>
+</html>
